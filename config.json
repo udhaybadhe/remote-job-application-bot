@@ -1,0 +1,93 @@
+{
+  "profile": {
+    "roles": [
+      "senior software engineer",
+      "senior backend engineer",
+      "senior back-end engineer",
+      "senior developer",
+      "senior java developer",
+      "lead software engineer",
+      "lead backend engineer",
+      "staff software engineer",
+      "staff backend engineer",
+      "principal software engineer",
+      "software engineer",
+      "backend engineer",
+      "back-end engineer",
+      "java developer",
+      "software developer",
+      "platform engineer",
+      "software architect",
+      "application developer"
+    ],
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "Microservices",
+      "REST",
+      "Kubernetes",
+      "OpenShift",
+      "Docker",
+      "Redis",
+      "Elasticsearch",
+      "OAuth2",
+      "API",
+      "Jenkins",
+      "CI/CD",
+      "PostgreSQL",
+      "SQL",
+      "Hibernate",
+      "JUnit",
+      "Mockito",
+      "AWS",
+      "OpenTelemetry",
+      "Grafana"
+    ],
+    "minimum_skill_matches": 2,
+    "countries": [
+      "Canada",
+      "USA"
+    ]
+  },
+  "max_alerts_per_run": 12,
+  "jobicy_enabled": true,
+  "jobicy_min_interval_minutes": 65,
+  "boards": [
+    {
+      "company": "Affirm",
+      "provider": "greenhouse",
+      "board": "affirm"
+    },
+    {
+      "company": "Hatch",
+      "provider": "greenhouse",
+      "board": "hatchcareers"
+    },
+    {
+      "company": "Upgrade",
+      "provider": "ashby",
+      "board": "upgrade"
+    },
+    {
+      "company": "Cohere",
+      "provider": "ashby",
+      "board": "cohere"
+    },
+    {
+      "company": "Maximum Technologies",
+      "provider": "ashby",
+      "board": "maximum"
+    },
+    {
+      "company": "Jeeves",
+      "provider": "lever",
+      "board": "tryjeeves"
+    },
+    {
+      "company": "Archy",
+      "provider": "ashby",
+      "board": "Archy"
+    }
+  ]
+}

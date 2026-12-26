@@ -1,0 +1,13 @@
+{
+  "first_name": "YOUR_FIRST_NAME",
+  "last_name": "YOUR_LAST_NAME",
+  "email": "YOUR_EMAIL",
+  "phone": "",
+  "city": "",
+  "linkedin": "",
+  "portfolio": "",
+  "resume_path": "PATH_TO_YOUR_RESUME.pdf",
+  "canadian_work_authorized": null,
+  "us_work_authorized": null,
+  "future_us_sponsorship_required": null
+}
