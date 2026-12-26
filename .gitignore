@@ -12,3 +12,5 @@ output/
 *.pdf
 *.doc
 profile.*.private.json
+resume*.txt
+resume*.json

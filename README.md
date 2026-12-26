@@ -24,6 +24,33 @@ The dry run performs public GET requests but does not send Telegram messages or 
 4. Run the **Unit Tests** workflow, then **Remote Job Monitor** manually. Its schedule is every 30 minutes at :17/:47 UTC (GitHub may delay scheduled runs). The Jobicy source starts a new pass at least 65 minutes after the previous pass was attempted; an effective 60–90+ minute cadence depending on executions. The other employer boards are checked each run. Be considerate of source limits and disable boards that deny access.
 5. Open the generated report artifact on your computer after download/extraction. Telegram alerts link to employer forms or the original Jobicy listing. The workflow logs and status show failed providers separately; a failed Telegram delivery stays eligible for retry. Alerts are spaced two seconds apart. HTTP 429 is retried up to twice using the server-requested cooldown (long cooldowns defer to the next run); other errors are logged with safe status codes, without tokens or response bodies. The job dashboard is generated even if a notification fails. For local operation use `python monitor.py scan --notify` with the two secrets in local environment variables.
 
+## Resume-based matching and fresh runs
+
+The default search uses the sample skills and roles in `config.json`. To use your own resume, keep the raw document **on your computer**, not in the repository. A local extractor recognizes skill keywords in the document and retains configurable desired job titles. It is a keyword-based starting point, not a complete assessment of experience or an ATS probability.
+
+On Windows:
+
+```powershell
+python -m pip install -r requirements-resume.txt
+python resume_profile.py "C:/Users/YourName/Documents/Resume.pdf"
+```
+
+For DOCX and UTF-8 TXT files, the extractor uses the Python standard library. PDF extraction requires a readable, text-based, unencrypted PDF and the optional pypdf package. For a scanned resume, use a text-based document. You can specify desired roles with repeated `--role` arguments and accurate unrecognized skills with repeated `--skill` arguments. If the output already exists, retain a backup or rename it before generating a new one.
+
+The extractor writes `profile.match.private.json`, which is ignored by Git. Open the file locally and review the roles, extracted skills, minimum skill count, and selected countries. It contains only matching preferences; the original resume, email, name, address, and phone are not uploaded.
+
+You can also copy `profile.match.example.json` to `profile.match.private.json` and edit the sample roles and skills to reflect your actual preferences; the sample contains no personal information. For manual local scans, the ignored file is read automatically. For GitHub Actions, create a repository secret named **JOB_PROFILE_JSON** and paste the reviewed JSON content into the secret. The secret takes precedence over the local profile, and the default config is used if neither exists. Do not paste passwords, identity information, or raw resume text into the secret. Invalid profile JSON stops the run rather than reverting silently to a different search.
+
+**Normal vs fresh runs**
+
+- Scheduled runs and manual runs with `fresh_run` unchecked only notify previously unsent matches.
+- To receive matching jobs again, go to **Actions → Remote Job Monitor → Run workflow**, check **fresh_run**, and run it. This resets the notification flags for pending jobs only; it never clears the tracker or resets applied/skipped/review status. A retry of the same GitHub run ID does not reset them again.
+- After updating your resume profile, select `fresh_run` if you want prior matching jobs sent again. Jobs from an earlier profile must match the current profile before receiving alerts. Historical jobs remain in the tracker; the Pending dashboard and application assistant filter by the current profile.
+- The 12-notification limit per execution, Telegram rate-limit handling, and source polling intervals still apply. Remaining valid pending matches continue over subsequent normal scheduled runs. A source that cannot be checked or is not due may supply its matches on a later scan; closed jobs and nonmatches are not guaranteed to be resent.
+- For a fresh local run (using Telegram environment variables), run `python monitor.py scan --notify --fresh-run`. Each new local invocation of this flag starts a new round. Use `python monitor.py scan --notify` for the remaining notifications; do not repeatedly use the fresh flag.
+
+The matching secret itself is not logged or committed, but job-match skill keywords and tracked listings are persisted and included in the dashboard. Anyone may read those records if the repository is public. A private repository is recommended; never upload the raw resume or personal credentials.
+
 ## Apply and track
 
 ### Local signup and application assistant (Windows)

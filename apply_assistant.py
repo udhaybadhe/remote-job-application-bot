@@ -172,12 +172,14 @@ def record_application(job_id,status='applied'):
     monitor.save_state(current)
 
 def choose_jobs(state,selected,limit):
+    active=state.get('active_profile_id')
+    eligible=lambda job: job.get('status')=='pending' and (not active or job.get('match_profile_id')==active)
     if selected:
         job=state['jobs'].get(selected)
         if not job:raise ValueError('Unknown job ID')
-        if job.get('status')!='pending':raise ValueError('Job is not pending; verify its status before explicitly reopening it with monitor.py mark JOB_ID pending')
+        if not eligible(job):raise ValueError('Job is not pending under the active matching profile; check the latest scan and status')
         return [(selected,job)]
-    return sorted([(i,j) for i,j in state['jobs'].items() if j.get('status')=='pending'],key=lambda kv:-kv[1]['score'])[:limit]
+    return sorted([(i,j) for i,j in state['jobs'].items() if eligible(j)],key=lambda kv:-kv[1]['score'])[:limit]
 
 def active_page(context,previous):
     # If user opened another tab, use newest, but require explicit destination approval.

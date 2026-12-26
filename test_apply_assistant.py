@@ -37,6 +37,10 @@ class ApplicationTests(unittest.TestCase):
         state={'jobs':{'a':{'status':'pending','score':90},'b':{'status':'applied','score':100},'c':{'status':'pending','score':80},'d':{'status':'review','score':99}}}
         self.assertEqual([k for k,j in a.choose_jobs(state,None,1)],['a'])
         with self.assertRaises(ValueError):a.choose_jobs(state,'b',1)
+    def test_pending_batch_filters_old_matching_profile(self):
+        state={'active_profile_id':'current','jobs':{'old':{'status':'pending','score':99,'match_profile_id':'old'},'new':{'status':'pending','score':60,'match_profile_id':'current'}}}
+        self.assertEqual([k for k,v in a.choose_jobs(state,None,10)],['new'])
+        with self.assertRaises(ValueError):a.choose_jobs(state,'old',1)
     def test_validate_private_profile(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/'profile.private.json';resume=Path(d)/'resume.pdf';resume.write_bytes(b'fixture')

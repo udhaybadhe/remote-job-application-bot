@@ -1,0 +1,2 @@
+# Optional local resume extraction; not required by GitHub Actions.
+pypdf==6.21.4
