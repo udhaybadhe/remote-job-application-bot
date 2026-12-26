@@ -39,7 +39,7 @@ For DOCX and UTF-8 TXT files, the extractor uses the Python standard library. PD
 
 The extractor writes `profile.match.private.json`, which is ignored by Git. Open the file locally and review the roles, extracted skills, minimum skill count, and selected countries. It contains only matching preferences; the original resume, email, name, address, and phone are not uploaded.
 
-For manual local scans, the ignored file is read automatically. For GitHub Actions, create a repository secret named **JOB_PROFILE_JSON** and paste the reviewed JSON content into the secret. The secret takes precedence over the local profile, and the default config is used if neither exists. Do not paste passwords, identity information, or raw resume text into the secret. Invalid profile JSON stops the run rather than reverting silently to a different search.
+You can also copy `profile.match.example.json` to `profile.match.private.json` and edit the sample roles and skills to reflect your actual preferences; the sample contains no personal information. For manual local scans, the ignored file is read automatically. For GitHub Actions, create a repository secret named **JOB_PROFILE_JSON** and paste the reviewed JSON content into the secret. The secret takes precedence over the local profile, and the default config is used if neither exists. Do not paste passwords, identity information, or raw resume text into the secret. Invalid profile JSON stops the run rather than reverting silently to a different search.
 
 **Normal vs fresh runs**
 
