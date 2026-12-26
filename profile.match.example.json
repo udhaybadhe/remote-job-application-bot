@@ -1,0 +1,23 @@
+{
+  "roles": [
+    "senior software engineer",
+    "senior backend engineer",
+    "senior java developer",
+    "backend developer",
+    "lead software engineer"
+  ],
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "Kafka",
+    "Microservices",
+    "REST",
+    "Kubernetes",
+    "OAuth2",
+    "SQL",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "minimum_skill_matches": 3,
+  "countries": ["Canada", "USA"]
+}
