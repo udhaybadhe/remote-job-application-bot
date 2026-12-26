@@ -11,6 +11,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import webbrowser
+import uuid
 from datetime import datetime, timezone, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -19,6 +20,7 @@ ROOT = Path(__file__).resolve().parent
 CONFIG = ROOT / 'config.json'
 STATE = ROOT / 'state.json'
 REPORT = ROOT / 'output' / 'jobs.html'
+MATCH_PROFILE = ROOT / 'profile.match.private.json'
 
 class TextParser(HTMLParser):
     def __init__(self):
@@ -47,6 +49,75 @@ def read_json(path):
     with path.open(encoding='utf-8') as f:
         return json.load(f)
 
+class MatchingProfileError(ValueError):
+    """A safe profile-validation error, without private input values."""
+
+
+def validate_matching_profile(profile):
+    if not isinstance(profile, dict) or set(profile) != {'roles','skills','minimum_skill_matches','countries'}:
+        raise MatchingProfileError('Matching profile must contain only roles, skills, minimum_skill_matches and countries')
+    clean = {}
+    for key in ('roles','skills','countries'):
+        values = profile[key]
+        if not isinstance(values,list) or not 1 <= len(values) <= 100:
+            raise MatchingProfileError(f'Matching profile {key} must be a nonempty list')
+        if any(not isinstance(v,str) or not v.strip() or len(v) > 100 or any(ord(c) < 32 for c in v) for v in values):
+            raise MatchingProfileError(f'Matching profile {key} must contain short, nonempty strings')
+        # Ignore duplicate keywords without inflating match scores.
+        seen = set()
+        clean[key] = [v.strip() for v in values if not (v.strip().casefold() in seen or seen.add(v.strip().casefold()))]
+    if any(v not in ('Canada','USA') for v in clean['countries']):
+        raise MatchingProfileError('Matching profile countries must be Canada and/or USA')
+    minimum = profile['minimum_skill_matches']
+    if type(minimum) is not int or not 1 <= minimum <= len(clean['skills']):
+        raise MatchingProfileError('minimum_skill_matches must be between 1 and the number of distinct skills')
+    clean['minimum_skill_matches'] = minimum
+    return clean
+
+
+def load_matching_profile(default, private_path=MATCH_PROFILE):
+    # A GitHub repository secret wins; local private profile is next.
+    # Never print private JSON or raw resume content. Invalid overrides fail
+    # closed instead of silently running the wrong search.
+    raw = os.getenv('JOB_PROFILE_JSON','').strip()
+    if raw:
+        try: profile=json.loads(raw)
+        except ValueError: raise MatchingProfileError('JOB_PROFILE_JSON is not valid JSON') from None
+        source='configured private matching profile'
+    elif private_path.is_file():
+        try: profile=read_json(private_path)
+        except (ValueError,OSError): raise MatchingProfileError('Local matching profile could not be read') from None
+        source='configured local matching profile'
+    else:
+        profile=default
+        source='default matching profile'
+    validated=validate_matching_profile(profile)
+    print(f'Using {source} ({len(validated["roles"])} roles, {len(validated["skills"])} skills).')
+    return validated
+
+
+def matching_profile_id(profile):
+    # Detect profile edits without persisting the private profile itself.
+    return hashlib.sha256(json.dumps(profile, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def begin_fresh_run(state, request_id):
+    if not request_id:
+        return False
+    ids = state.setdefault('fresh_run_ids',[])
+    if request_id in ids:
+        print('Fresh run already initialized; continuing pending notifications.')
+        return False
+    # Resend pending jobs only; never reset applied/skipped/review status.
+    for job in state['jobs'].values():
+        if job.get('status') == 'pending':
+            job['alerted'] = False
+    ids.append(request_id)
+    state['fresh_run_ids'] = ids[-100:]
+    print('Fresh run initialized: pending notification flags reset; application history preserved.')
+    return True
+
+
 def load_state(path=STATE):
     # Fail closed rather than losing deduplication history.
     state = read_json(path)
@@ -55,6 +126,8 @@ def load_state(path=STATE):
     for job in state['jobs'].values():
         if not isinstance(job, dict) or job.get('status') not in ('pending', 'applied', 'skipped', 'review'):
             raise ValueError('Invalid job state; restore a valid state.json')
+    if 'fresh_run_ids' in state and (not isinstance(state['fresh_run_ids'],list) or any(not isinstance(v,str) for v in state['fresh_run_ids'])):
+        raise ValueError('Invalid fresh run history; restore a valid state.json')
     if state.get('last_jobicy_attempt'):
         datetime.fromisoformat(state['last_jobicy_attempt'])
     return state
@@ -280,11 +353,19 @@ def generate_report(state, profile, path=REPORT):
     esc = lambda v: html.escape(str(v),quote=True)
     data=[]
     for key,job in sorted(state['jobs'].items(),key=lambda kv:(kv[1]['status']!='pending',-kv[1]['score'],kv[0])):
-        data.append(f'<tr data-status="{esc(job["status"])}"><td><strong>{esc(job["title"])}</strong><br><small>{esc(job["company"])}</small></td><td>{esc(job["location"])}</td><td>{job["score"]}/100<br><small>{esc(", ".join(job["skills"]))}</small></td><td>{esc(job["salary"] or "Not listed")}</td><td>{esc(job["status"])}</td><td><small>{esc(job["last_seen"][:10])}<br>{esc(job["source"])}</small></td><td><a href="{esc(job["url"])}" target="_blank" rel="noopener noreferrer">Review &amp; apply ↗</a><br><code>{esc(key)}</code></td></tr>')
-    path.write_text('''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Remote Job Finder</title><style>body{font:15px system-ui;color:#172b35;background:#f4f7f7;margin:0}main{max-width:1240px;padding:32px 24px;margin:auto}h1{margin:0 0 10px;font-size:29px}p{line-height:1.5;color:#49616b}section{background:white;padding:20px;border:1px solid #dde5e7;border-radius:12px;margin:18px 0}input,select{font:inherit;padding:11px;border:1px solid #b9ccce;border-radius:7px}input{width:min(400px,85%)}table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:14px 10px;border-bottom:1px solid #e5ebec;vertical-align:top}th{color:#49616b}a{color:#00685f;font-weight:600}small{color:#5d7680}code{font-size:11px}.scroll{overflow-x:auto}button{font:inherit;background:#00685f;color:#fff;border:0;padding:10px 14px;border-radius:6px;cursor:pointer}</style></head><body><main><h1>Remote Job Finder</h1><p>Canada &amp; USA · Keyword-matched software engineering opportunities</p><section><strong>Applicant answers (review exact wording)</strong><p>'''+esc('Canada work authorized: '+('Confirm privately')+' | US work authorized: '+('Confirm privately')+' | Future US sponsorship required: '+('Confirm privately'))+'''</p><p>Enter authorization answers only in your ignored local profile and confirm they apply to each job. Open the employer listing, verify eligibility, then complete the application. A listing may have closed since its last check. Use the local application assistant for reviewed submissions; the scheduled monitor never submits applications.</p></section><section><input id="query" placeholder="Search title, company, skills or location"> <select id="filter"><option value="pending">Pending</option><option value="all">All tracked</option><option value="applied">Applied</option><option value="skipped">Skipped</option><option value="review">Needs confirmation</option></select><p id="count"></p><div class="scroll"><table><thead><tr><th>Role</th><th>Location</th><th>Match</th><th>Salary</th><th>Status</th><th>Last observed</th><th>Application</th></tr></thead><tbody>'''+''.join(data)+'''</tbody></table></div></section><p>To record an application after submission, run <code>python monitor.py mark JOB_ID applied</code> in the project. Jobicy rows link to and credit Jobicy. This is a local snapshot, not a guarantee of openings or eligibility.</p></main><script>const q=document.querySelector('#query'),f=document.querySelector('#filter');function filter(){let n=0;document.querySelectorAll('tbody tr').forEach(r=>{let ok=(f.value==='all'||r.dataset.status===f.value)&&r.textContent.toLowerCase().includes(q.value.toLowerCase());r.hidden=!ok;if(ok)n++});document.querySelector('#count').textContent=n+' matching tracked jobs'}q.addEventListener('input',filter);f.addEventListener('change',filter);filter()</script></body></html>''',encoding='utf-8')
+        matches_active = 1 if not state.get('active_profile_id') or job.get('match_profile_id') == state['active_profile_id'] else 0
+        data.append(f'<tr data-matched="{matches_active}" data-status="{esc(job["status"])}"><td><strong>{esc(job["title"])}</strong><br><small>{esc(job["company"])}</small></td><td>{esc(job["location"])}</td><td>{job["score"]}/100<br><small>{esc(", ".join(job["skills"]))}</small></td><td>{esc(job["salary"] or "Not listed")}</td><td>{esc(job["status"])}</td><td><small>{esc(job["last_seen"][:10])}<br>{esc(job["source"])}</small></td><td><a href="{esc(job["url"])}" target="_blank" rel="noopener noreferrer">Review &amp; apply ↗</a><br><code>{esc(key)}</code></td></tr>')
+    path.write_text('''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Remote Job Finder</title><style>body{font:15px system-ui;color:#172b35;background:#f4f7f7;margin:0}main{max-width:1240px;padding:32px 24px;margin:auto}h1{margin:0 0 10px;font-size:29px}p{line-height:1.5;color:#49616b}section{background:white;padding:20px;border:1px solid #dde5e7;border-radius:12px;margin:18px 0}input,select{font:inherit;padding:11px;border:1px solid #b9ccce;border-radius:7px}input{width:min(400px,85%)}table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:14px 10px;border-bottom:1px solid #e5ebec;vertical-align:top}th{color:#49616b}a{color:#00685f;font-weight:600}small{color:#5d7680}code{font-size:11px}.scroll{overflow-x:auto}button{font:inherit;background:#00685f;color:#fff;border:0;padding:10px 14px;border-radius:6px;cursor:pointer}</style></head><body><main><h1>Remote Job Finder</h1><p>Canada &amp; USA · Keyword-matched software engineering opportunities</p><section><strong>Applicant answers (review exact wording)</strong><p>'''+esc('Canada work authorized: '+('Confirm privately')+' | US work authorized: '+('Confirm privately')+' | Future US sponsorship required: '+('Confirm privately'))+'''</p><p>Enter authorization answers only in your ignored local profile and confirm they apply to each job. Open the employer listing, verify eligibility, then complete the application. A listing may have closed since its last check. The full tracker also retains historical jobs from earlier matching profiles. Use the local application assistant for reviewed submissions; the scheduled monitor never submits applications.</p></section><section><input id="query" placeholder="Search title, company, skills or location"> <select id="filter"><option value="pending">Pending</option><option value="all">All tracked</option><option value="applied">Applied</option><option value="skipped">Skipped</option><option value="review">Needs confirmation</option></select><p id="count"></p><div class="scroll"><table><thead><tr><th>Role</th><th>Location</th><th>Match</th><th>Salary</th><th>Status</th><th>Last observed</th><th>Application</th></tr></thead><tbody>'''+''.join(data)+'''</tbody></table></div></section><p>To record an application after submission, run <code>python monitor.py mark JOB_ID applied</code> in the project. Jobicy rows link to and credit Jobicy. This is a local snapshot, not a guarantee of openings or eligibility.</p></main><script>const q=document.querySelector('#query'),f=document.querySelector('#filter');function filter(){let n=0;document.querySelectorAll('tbody tr').forEach(r=>{let ok=(f.value==='all'||(r.dataset.status===f.value&&(f.value!=='pending'||r.dataset.matched==='1')))&&r.textContent.toLowerCase().includes(q.value.toLowerCase());r.hidden=!ok;if(ok)n++});document.querySelector('#count').textContent=n+' matching tracked jobs'}q.addEventListener('input',filter);f.addEventListener('change',filter);filter()</script></body></html>''',encoding='utf-8')
 
-def scan(config,state,notify=False,save=True,now=None):
+def scan(config,state,notify=False,save=True,now=None,fresh_run_id=None):
     now = now or utc_now()
+    profile_id=matching_profile_id(config['profile'])
+    state['active_profile_id']=profile_id
+    if fresh_run_id:
+        if not notify or not save:
+            raise ValueError('Fresh run requires a live notification run')
+        if begin_fresh_run(state,fresh_run_id):
+            save_state(state)
     boards = list(config['boards'])
     if config.get('jobicy_enabled') and jobicy_due(state,config,now):
         boards.append({'company':'Jobicy','provider':'jobicy','board':'public'})
@@ -302,15 +383,15 @@ def scan(config,state,notify=False,save=True,now=None):
                 key = fingerprint(m)
                 previous = state['jobs'].get(key,{})
                 # Prefer employer-hosted application pages over aggregator duplicates.
-                if previous and previous['source']!='jobicy' and m['source']=='jobicy': continue
-                m.update(status=previous.get('status','pending'), alerted=previous.get('alerted',False), first_seen=previous.get('first_seen',now.isoformat()), last_seen=now.isoformat())
+                if previous and previous['source']!='jobicy' and m['source']=='jobicy' and previous.get('match_profile_id') == profile_id and now - datetime.fromisoformat(previous['last_seen']) <= timedelta(days=1): continue
+                m.update(status=previous.get('status','pending'), alerted=previous.get('alerted',False), first_seen=previous.get('first_seen',now.isoformat()), last_seen=now.isoformat(), match_profile_id=profile_id)
                 state['jobs'][key] = m
         except (OSError,ValueError,KeyError,TypeError) as exc:
             failures.append(board['company']); print(f'{board["company"]}: fetch failed ({type(exc).__name__}); will retry later')
         finally:
             time.sleep(0.3)
     if save: save_state(state)
-    pending = sorted([(k,j) for k,j in state['jobs'].items() if j['status']=='pending' and not j['alerted'] and now - datetime.fromisoformat(j['last_seen']) <= timedelta(days=1)],key=lambda kv:-kv[1]['score'])
+    pending = sorted([(k,j) for k,j in state['jobs'].items() if j['status']=='pending' and not j['alerted'] and j.get('match_profile_id')==profile_id and now - datetime.fromisoformat(j['last_seen']) <= timedelta(days=1)],key=lambda kv:-kv[1]['score'])
     batch = pending[:config['max_alerts_per_run']]
     if notify:
         print(f'{len(pending)} pending notifications; sending up to {len(batch)} this run', flush=True)
@@ -328,16 +409,21 @@ def scan(config,state,notify=False,save=True,now=None):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     sub=parser.add_subparsers(dest='command',required=True)
-    s=sub.add_parser('scan');s.add_argument('--notify',action='store_true');s.add_argument('--dry-run',action='store_true')
+    s=sub.add_parser('scan');s.add_argument('--notify',action='store_true');s.add_argument('--dry-run',action='store_true');s.add_argument('--fresh-run',action='store_true',help='Resend pending matches once; requires --notify')
     sub.add_parser('report'); sub.add_parser('open-report')
     m=sub.add_parser('mark');m.add_argument('job_id');m.add_argument('status',choices=['pending','applied','skipped','review'])
     a=sub.add_parser('open');a.add_argument('job_id')
     d=sub.add_parser('prepare');d.add_argument('job_id')
-    args=parser.parse_args();config=read_json(CONFIG);state=load_state()
+    args=parser.parse_args();config=read_json(CONFIG);config['profile']=load_matching_profile(config['profile']);state=load_state()
     if args.command=='scan':
         if args.dry_run and args.notify: parser.error('Dry-run cannot send Telegram messages')
+        if args.fresh_run and (not args.notify or args.dry_run): parser.error('Fresh run requires --notify without --dry-run')
+        # GitHub retries of the same run ID must not reset flags again.
+        request_id = None
+        if args.fresh_run:
+            request_id = 'github:' + os.environ['GITHUB_RUN_ID'] if os.getenv('GITHUB_RUN_ID') else 'local:' + uuid.uuid4().hex
         try:
-            return scan(config,state,notify=args.notify,save=not args.dry_run)
+            return scan(config,state,notify=args.notify,save=not args.dry_run,fresh_run_id=request_id)
         except TelegramDeliveryError as exc:
             print(f'Monitor stopped: {exc}', file=sys.stderr, flush=True)
             return 1
@@ -363,5 +449,7 @@ def main():
 
 if __name__=='__main__':
     try: raise SystemExit(main())
+    except MatchingProfileError as exc:
+        print(f'Monitor stopped: {exc}',file=sys.stderr);raise SystemExit(1)
     except (RuntimeError,ValueError,OSError,KeyError) as exc:
         print(f'Monitor stopped: {type(exc).__name__}',file=sys.stderr);raise SystemExit(1)
