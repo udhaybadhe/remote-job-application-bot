@@ -1,1 +1,2520 @@
-{"version": 1, "jobs": {}, "last_jobicy_attempt": ""}
+{
+  "version": 1,
+  "jobs": {
+    "d142a7d1c5e3fc49": {
+      "id": "greenhouse:affirm:8197334003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197334003",
+      "posted": "2026-12-23T12:01:59-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "4e26253049f3e7fa": {
+      "id": "greenhouse:affirm:8197327003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197327003",
+      "posted": "2026-12-11T12:09:21-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "701c67adf2d475ec": {
+      "id": "greenhouse:affirm:8040388003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (AI Platform)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040388003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "9d711b35b38983ce": {
+      "id": "greenhouse:affirm:7785814003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Batch Infra)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7785814003",
+      "posted": "2026-12-03T12:05:25-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "4567c9b7aa438026": {
+      "id": "greenhouse:affirm:7785812003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Batch Infra)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7785812003",
+      "posted": "2026-12-15T12:31:44-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "c377d7c5c39ea7b2": {
+      "id": "greenhouse:affirm:8033589003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Capacity Modeling)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8033589003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "f4863a2154049670": {
+      "id": "greenhouse:affirm:8230078003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Code Standards)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230078003",
+      "posted": "2026-12-18T16:32:07-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "REST",
+        "CI/CD"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "dd554fd634c8c0c5": {
+      "id": "greenhouse:affirm:8230080003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Code Standards)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230080003",
+      "posted": "2026-12-18T16:32:10-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "Java",
+        "REST",
+        "CI/CD"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "d96e2fb7ac1f6701": {
+      "id": "greenhouse:affirm:8181191003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Continuous Delivery)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8181191003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "CI/CD",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "2338700070ad13c1": {
+      "id": "greenhouse:affirm:8181193003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Continuous Delivery)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8181193003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "CI/CD",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "00a363e9b460dd72": {
+      "id": "greenhouse:affirm:8199419003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (ML Feature Platform)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8199419003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "1ba24fe188770210": {
+      "id": "greenhouse:affirm:8199421003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (ML Feature Platform)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8199421003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "18db00c779684c1f": {
+      "id": "greenhouse:affirm:8201465003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (ML Training and Serving)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8201465003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "a5e53d8852131031": {
+      "id": "greenhouse:affirm:8201463003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (ML Training and Serving)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8201463003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "f23cab2bfaba9ec1": {
+      "id": "greenhouse:affirm:8009368003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, backend (Online Storage)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8009368003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "Redis",
+        "SQL",
+        "AWS"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": true,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "2d464ee0ca2055b0": {
+      "id": "greenhouse:affirm:8009366003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Online Storage)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8009366003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "Redis",
+        "SQL",
+        "AWS"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "9d4e973c47488b00": {
+      "id": "greenhouse:affirm:8040406003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (PBA - Core)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040406003",
+      "posted": "2026-12-18T12:26:51-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "8b201328cc0afc0d": {
+      "id": "greenhouse:affirm:8040404003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (PBA - Core)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040404003",
+      "posted": "2026-12-18T12:26:49-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "a165671278b1c7fb": {
+      "id": "greenhouse:affirm:8199161003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Trust Infra)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8199161003",
+      "posted": "2026-12-18T09:08:54-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "639f5650cc456284": {
+      "id": "greenhouse:affirm:8199163003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Trust Infra)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8199163003",
+      "posted": "2026-12-18T09:08:54-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "80415855f34725bd": {
+      "id": "greenhouse:affirm:8017286003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Workload Safety)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8017286003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "API"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "577f1221985e856d": {
+      "id": "greenhouse:affirm:8017284003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Workload Safety)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8017284003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "API"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "2d674d6db0d54c7f": {
+      "id": "greenhouse:affirm:7663434003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Frontend (Consumer Engineering)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7663434003",
+      "posted": "2026-12-09T15:10:42-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "CI/CD",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "ab865f8f815b7ee4": {
+      "id": "greenhouse:affirm:8208580003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Fullstack (Capital Orchestration)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8208580003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "SQL",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "bec7672265e8e297": {
+      "id": "greenhouse:affirm:8057950003",
+      "company": "Affirm",
+      "title": "Senior Staff Software Engineer, Backend (Compute Platform)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8057950003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "CI/CD",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "d4a13e3b2738a185": {
+      "id": "greenhouse:affirm:8057948003",
+      "company": "Affirm",
+      "title": "Senior Staff Software Engineer, Backend (Compute Platform)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8057948003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "CI/CD",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "eaeb9ffc18057d00": {
+      "id": "greenhouse:affirm:8222697003",
+      "company": "Affirm",
+      "title": "Software Engineer I, Backend",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+      "posted": "2026-12-04T14:22:46-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 55,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "e8d3e7e604b5882a": {
+      "id": "greenhouse:affirm:8222698003",
+      "company": "Affirm",
+      "title": "Software Engineer I, Backend",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8222698003",
+      "posted": "2026-12-04T14:22:47-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 55,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "d044ae0944d7b315": {
+      "id": "greenhouse:affirm:8208526003",
+      "company": "Affirm",
+      "title": "Software Engineer I, Backend (Edge Traffic)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8208526003",
+      "posted": "2026-12-07T17:43:18-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 55,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "7f185814ee2a7dde": {
+      "id": "greenhouse:affirm:8196112003",
+      "company": "Affirm",
+      "title": "Software Engineer II, Backend",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8196112003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 55,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "8f1533b332a87bbf": {
+      "id": "greenhouse:affirm:8207671003",
+      "company": "Affirm",
+      "title": "Software Engineer II, Backend",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8207671003",
+      "posted": "2026-12-02T01:25:25-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 55,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "075a86bfa8ef55a3": {
+      "id": "greenhouse:affirm:8016932003",
+      "company": "Affirm",
+      "title": "Software Engineer II - Enterprise IAM",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8016932003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "API",
+        "CI/CD",
+        "AWS"
+      ],
+      "score": 60,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "c38c03f4b386ab5c": {
+      "id": "greenhouse:affirm:7749753003",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Capital Orchestration)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7749753003",
+      "posted": "2026-12-17T09:48:40-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "SQL"
+      ],
+      "score": 50,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "f28b9e1aeac12382": {
+      "id": "greenhouse:affirm:8042399003",
+      "company": "Affirm",
+      "title": "Software Engineer II, Full Stack (Card Pre-Swipe Experience)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8042399003",
+      "posted": "2026-12-11T17:33:53-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 55,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "16d4e200f098b25f": {
+      "id": "greenhouse:affirm:7813107003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Affirm Bank",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7813107003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "CI/CD",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "1dbe6f8c5564d4a4": {
+      "id": "greenhouse:affirm:8223487003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (AI Enablement)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
+      "posted": "2026-12-15T18:08:38-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "CI/CD",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "e58b17b70f0cde9b": {
+      "id": "greenhouse:affirm:8003799003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Identity Decisioning)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8003799003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "15c77650029f5db6": {
+      "id": "greenhouse:affirm:8003801003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Identity Decisioning)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8003801003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "7fdcb0da80bd734b": {
+      "id": "greenhouse:affirm:7800317003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Ledger Engineering)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7800317003",
+      "posted": "2026-12-09T18:31:52-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "49748a6c091fe663": {
+      "id": "greenhouse:affirm:7800319003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Ledger Engineering)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7800319003",
+      "posted": "2026-12-09T18:32:45-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "b565ee20a20b0e21": {
+      "id": "greenhouse:affirm:8040396003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Observability)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040396003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kafka",
+        "REST",
+        "Kubernetes",
+        "AWS",
+        "OpenTelemetry"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "59bfe63840c9d1fd": {
+      "id": "greenhouse:affirm:8098803003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Observability)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8098803003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "Kafka",
+        "REST",
+        "Kubernetes",
+        "AWS",
+        "OpenTelemetry"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "03f0da39798ef0bb": {
+      "id": "greenhouse:affirm:7833950003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Online Storage)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7833950003",
+      "posted": "2026-12-20T17:16:35-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "Redis",
+        "PostgreSQL",
+        "SQL",
+        "AWS"
+      ],
+      "score": 80,
+      "status": "pending",
+      "alerted": true,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "59ef1ab50adf723b": {
+      "id": "greenhouse:affirm:7833952003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Online Storage)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7833952003",
+      "posted": "2026-12-17T10:40:08-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "Redis",
+        "PostgreSQL",
+        "SQL",
+        "AWS"
+      ],
+      "score": 80,
+      "status": "pending",
+      "alerted": true,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "04318112869c8ef8": {
+      "id": "greenhouse:affirm:7819704003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Order Platform)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7819704003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "API",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "2fe6f8fe0c0b6cbd": {
+      "id": "greenhouse:affirm:7719647003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Resilience)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7719647003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "468e0d5779fb4cfd": {
+      "id": "greenhouse:affirm:7719649003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Resilience)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7719649003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "Java",
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "52ad8ee67f583c8d": {
+      "id": "greenhouse:affirm:8208590003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Frontend (Marketing and Privacy Engineering)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8208590003",
+      "posted": "2026-12-02T10:14:29-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "63f131b67ebc0b56": {
+      "id": "greenhouse:affirm:8162558003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Fullstack (Account Management)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8162558003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "24dc46a4eabb5b2f": {
+      "id": "greenhouse:affirm:8162556003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Fullstack (Account Management)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8162556003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "e14514ccfed9330f": {
+      "id": "greenhouse:affirm:8216745003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Full Stack (App Experience)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216745003",
+      "posted": "2026-12-11T17:29:50-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "d98240f7988e67b7": {
+      "id": "greenhouse:affirm:8216747003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Full Stack (App Experience)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216747003",
+      "posted": "2026-12-11T17:29:50-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "c2d89b1600b93ec8": {
+      "id": "greenhouse:affirm:7829427003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Mobile (App Infrastructure)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "CI/CD"
+      ],
+      "score": 60,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "853666c872254e5e": {
+      "id": "greenhouse:affirm:7829429003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Mobile (App Infrastructure)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
+      "posted": "2026-12-01T14:26:48-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "CI/CD"
+      ],
+      "score": 60,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "95683745392bed88": {
+      "id": "greenhouse:affirm:8040271003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Mobile (Card Experiences)",
+      "location": "Remote US",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040271003",
+      "posted": "2026-12-01T15:27:32-05:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "c54c8c352c82aef3": {
+      "id": "greenhouse:affirm:8040273003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Mobile (Card Experiences)",
+      "location": "Remote Canada",
+      "work": "remote",
+      "type": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040273003",
+      "posted": "2026-12-01T15:27:34-05:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "7442df6170cd22df": {
+      "id": "ashby:cohere:https://jobs.ashbyhq.com/cohere/41f23dad-9da2-451a-bd1e-a1800437cb64",
+      "company": "Cohere",
+      "title": "Staff Software Engineer, Inference Infrastructure",
+      "location": "United States; San Francisco; Canada; New York; Ottawa; Toronto; Montreal; United States",
+      "work": "Remote",
+      "type": "FullTime",
+      "source": "ashby",
+      "url": "https://jobs.ashbyhq.com/cohere/41f23dad-9da2-451a-bd1e-a1800437cb64/application",
+      "posted": "2026-01-12T22:53:17.094+00:00",
+      "salary": "$190K – $325K • Offers Equity • Multiple Ranges",
+      "regions": [
+        "Canada",
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "API",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "499e183e02abdb5d": {
+      "id": "ashby:cohere:https://jobs.ashbyhq.com/cohere/a10a96b5-f772-466d-9297-f021f78ca9c0",
+      "company": "Cohere",
+      "title": "Software Engineer, Security",
+      "location": "Toronto; San Francisco; Canada; United States; New York; Montreal; Canada",
+      "work": "Remote",
+      "type": "FullTime",
+      "source": "ashby",
+      "url": "https://jobs.ashbyhq.com/cohere/a10a96b5-f772-466d-9297-f021f78ca9c0/application",
+      "posted": "2026-09-17T19:46:04.566+00:00",
+      "salary": "$180K – $325K • Offers Equity • Multiple Ranges",
+      "regions": [
+        "Canada",
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 50,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "4e7bcde8e63b62fa": {
+      "id": "ashby:cohere:https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
+      "company": "Cohere",
+      "title": "Software Engineer, Product Infrastructure — Performance and Scalability",
+      "location": "Canada; Toronto; Canada",
+      "work": "Remote",
+      "type": "FullTime",
+      "source": "ashby",
+      "url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91/application",
+      "posted": "2026-12-18T02:22:52.632+00:00",
+      "salary": "CA$280K – CA$415K • Offers Equity",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "Kubernetes",
+        "AWS",
+        "OpenTelemetry"
+      ],
+      "score": 55,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "ecba085e97006fed": {
+      "id": "ashby:cohere:https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+      "company": "Cohere",
+      "title": "Software Engineer, Product Infrastructure — Cloud Platform",
+      "location": "Canada; Ottawa; Toronto; Montreal; Canada",
+      "work": "Remote",
+      "type": "FullTime",
+      "source": "ashby",
+      "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8/application",
+      "posted": "2026-12-18T02:17:27.822+00:00",
+      "salary": "CA$280K – CA$415K • Offers Equity",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 50,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "21dd223ae5b45869": {
+      "id": "ashby:cohere:https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
+      "company": "Cohere",
+      "title": "Software Engineer, Product Infrastructure — Reliability & Observability",
+      "location": "Toronto; Canada; Canada",
+      "work": "Remote",
+      "type": "FullTime",
+      "source": "ashby",
+      "url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c/application",
+      "posted": "2026-12-18T02:19:10.407+00:00",
+      "salary": "CA$280K – CA$415K • Offers Equity",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "Kubernetes",
+        "AWS",
+        "OpenTelemetry",
+        "Grafana"
+      ],
+      "score": 60,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "90a516b36854a6d3": {
+      "id": "ashby:maximum:https://jobs.ashbyhq.com/maximum/5714dd51-732e-445c-bd0c-e7853f7094c2",
+      "company": "Maximum Technologies",
+      "title": "Senior Software Engineer",
+      "location": "Ontario, Canada; United States; Canada",
+      "work": "Remote",
+      "type": "FullTime",
+      "source": "ashby",
+      "url": "https://jobs.ashbyhq.com/maximum/5714dd51-732e-445c-bd0c-e7853f7094c2/application",
+      "posted": "2026-11-05T17:44:26.394+00:00",
+      "salary": "",
+      "regions": [
+        "Canada",
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "API",
+        "SQL"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "f1791f7ff7692467": {
+      "id": "ashby:maximum:https://jobs.ashbyhq.com/maximum/61167f22-0969-40fb-a6dc-cc8d7a482a8c",
+      "company": "Maximum Technologies",
+      "title": "Senior Staff Software Engineer",
+      "location": "Ontario, Canada; United States; Canada",
+      "work": "Remote",
+      "type": "FullTime",
+      "source": "ashby",
+      "url": "https://jobs.ashbyhq.com/maximum/61167f22-0969-40fb-a6dc-cc8d7a482a8c/application",
+      "posted": "2026-11-05T20:16:29.841+00:00",
+      "salary": "",
+      "regions": [
+        "Canada",
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "API",
+        "SQL"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "8d7de9a7e2a73622": {
+      "id": "ashby:maximum:https://jobs.ashbyhq.com/maximum/dea7d745-bc93-4c9a-8f9a-30557f75b512",
+      "company": "Maximum Technologies",
+      "title": "Staff Software Engineer",
+      "location": "Ontario, Canada; United States; Canada",
+      "work": "Remote",
+      "type": "FullTime",
+      "source": "ashby",
+      "url": "https://jobs.ashbyhq.com/maximum/dea7d745-bc93-4c9a-8f9a-30557f75b512/application",
+      "posted": "2026-11-05T19:56:07.830+00:00",
+      "salary": "",
+      "regions": [
+        "Canada",
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "API",
+        "SQL"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "20444e9849a541f6": {
+      "id": "lever:tryjeeves:5bd1a914-2832-4641-b50f-f3f40d69acfd",
+      "company": "Jeeves",
+      "title": "Senior Backend Engineer",
+      "location": "Canada",
+      "work": "remote",
+      "type": "Full-time",
+      "source": "lever",
+      "url": "https://jobs.lever.co/tryjeeves/5bd1a914-2832-4641-b50f-f3f40d69acfd/apply",
+      "posted": "",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "Kafka",
+        "Microservices",
+        "Kubernetes",
+        "Docker",
+        "Redis",
+        "API",
+        "CI/CD",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "score": 95,
+      "status": "pending",
+      "alerted": true,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "d7caaf8a4d8b7a64": {
+      "id": "lever:tryjeeves:75cb18c2-fb97-4469-b000-2df1b7d73ce9",
+      "company": "Jeeves",
+      "title": "Senior Backend Engineer",
+      "location": "United States",
+      "work": "remote",
+      "type": "Full-time",
+      "source": "lever",
+      "url": "https://jobs.lever.co/tryjeeves/75cb18c2-fb97-4469-b000-2df1b7d73ce9/apply",
+      "posted": "",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kafka",
+        "Microservices",
+        "Kubernetes",
+        "Docker",
+        "Redis",
+        "API",
+        "CI/CD",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "score": 95,
+      "status": "pending",
+      "alerted": true,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "c3a149b5eebf58dc": {
+      "id": "ashby:Archy:https://jobs.ashbyhq.com/Archy/6ccab302-5c12-47f5-bb69-277b500959d3",
+      "company": "Archy",
+      "title": "Staff Frontend Software Engineer",
+      "location": "United States; ; U.S.A",
+      "work": "Remote",
+      "type": "FullTime",
+      "source": "ashby",
+      "url": "https://jobs.ashbyhq.com/Archy/6ccab302-5c12-47f5-bb69-277b500959d3/application",
+      "posted": "2026-12-22T21:45:21.744+00:00",
+      "salary": "$190K – $220K",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "REST"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "9fc0318032d4167c": {
+      "id": "ashby:Archy:https://jobs.ashbyhq.com/Archy/e6091485-6c59-487c-be7a-20ea62770ed9",
+      "company": "Archy",
+      "title": "Staff Backend Software Engineer",
+      "location": "United States; ; U.S.A",
+      "work": "Remote",
+      "type": "FullTime",
+      "source": "ashby",
+      "url": "https://jobs.ashbyhq.com/Archy/e6091485-6c59-487c-be7a-20ea62770ed9/application",
+      "posted": "2026-12-21T23:58:33.510+00:00",
+      "salary": "$190K – $220K",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "REST"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "e4c5f5ef3af6018b": {
+      "id": "jobicy:public:171442",
+      "company": "Attain Talent",
+      "title": "Senior Software Engineer – Data Focused",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/171442-senior-software-engineer-data-focused",
+      "posted": "2026-12-25T07:12:04+00:00",
+      "salary": "USD 130,000–140,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kafka",
+        "PostgreSQL",
+        "SQL",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "89eef07f846c4117": {
+      "id": "jobicy:public:171318",
+      "company": "brightwheel",
+      "title": "Senior AI Software Engineer, Product",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/171318-senior-ai-software-engineer-product",
+      "posted": "2026-12-24T23:15:17+00:00",
+      "salary": "USD 133,000–189,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "Docker",
+        "Redis",
+        "CI/CD",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "score": 80,
+      "status": "pending",
+      "alerted": true,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "bdd9581572dd4b13": {
+      "id": "jobicy:public:171208",
+      "company": "ClickUp",
+      "title": "Staff Backend Engineer, Hierarchy",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/171208-staff-backend-engineer-hierarchy-2",
+      "posted": "2026-12-24T15:10:46+00:00",
+      "salary": "USD 200,000–250,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kafka",
+        "Microservices",
+        "Kubernetes",
+        "Docker",
+        "API",
+        "PostgreSQL",
+        "SQL"
+      ],
+      "score": 85,
+      "status": "pending",
+      "alerted": true,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "bac1bb628643fad3": {
+      "id": "jobicy:public:171167",
+      "company": "6sense",
+      "title": "Staff Software Engineer - Data Platform & Entity Resolution",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/171167-staff-software-engineer-data-platform-entity-resolution",
+      "posted": "2026-12-24T13:10:50+00:00",
+      "salary": "USD 209,496–276,838 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "Redis",
+        "Elasticsearch",
+        "SQL",
+        "AWS"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "d784a0d43b2587b9": {
+      "id": "jobicy:public:171093",
+      "company": "Focus Consulting LLC",
+      "title": "Staff Software Engineer",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/171093-staff-software-engineer-24",
+      "posted": "2026-12-24T08:11:04+00:00",
+      "salary": "USD 170,000–180,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "API",
+        "CI/CD",
+        "SQL",
+        "AWS"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "4b9775e03f7978ce": {
+      "id": "jobicy:public:171087",
+      "company": "Focus Consulting LLC",
+      "title": "Senior Software Engineer",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/171087-senior-software-engineer-42",
+      "posted": "2026-12-24T08:10:39+00:00",
+      "salary": "USD 135,000–170,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "API",
+        "CI/CD",
+        "SQL",
+        "AWS"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "27f4cd6f5326bf54": {
+      "id": "jobicy:public:171086",
+      "company": "ExtraHop",
+      "title": "Principal Software Engineer | MLI",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/171086-principal-software-engineer-mli",
+      "posted": "2026-12-24T08:10:38+00:00",
+      "salary": "USD 185,000–198,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "Docker",
+        "CI/CD",
+        "AWS",
+        "Grafana"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "c104218cdc009bbe": {
+      "id": "jobicy:public:171053",
+      "company": "Reddit",
+      "title": "Front End Software Engineer, Consumer Engineering",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/171053-front-end-software-engineer-consumer-engineering-2",
+      "posted": "2026-12-24T05:01:31+00:00",
+      "salary": "USD 164,200–229,900 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "API"
+      ],
+      "score": 50,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "d52dd787b8790c17": {
+      "id": "jobicy:public:170991",
+      "company": "BETA Technologies",
+      "title": "Data Platform Engineer, Digital Operations",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170991-data-platform-engineer-digital-operations",
+      "posted": "2026-12-24T00:51:03+00:00",
+      "salary": "USD 140,000–160,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "SQL",
+        "AWS"
+      ],
+      "score": 55,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "38b1360002a5dc02": {
+      "id": "jobicy:public:170952",
+      "company": "1Password",
+      "title": "Senior Developer, Trust Platforms",
+      "location": "Canada, USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170952-senior-developer-trust-platforms",
+      "posted": "2026-12-23T20:41:57+00:00",
+      "salary": "USD 153,000–214,000 / yearly",
+      "regions": [
+        "Canada",
+        "USA"
+      ],
+      "skills": [
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "947b86dc637ba869": {
+      "id": "jobicy:public:170652",
+      "company": "Instacart",
+      "title": "Staff Software Engineer, Developer Experience",
+      "location": "Canada",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170652-staff-software-engineer-developer-experience",
+      "posted": "2026-12-23T02:58:20+00:00",
+      "salary": "CAD 229,000–241,500 / yearly",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "Kubernetes",
+        "Docker",
+        "Jenkins",
+        "CI/CD",
+        "AWS"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "dab3ff310639e736": {
+      "id": "jobicy:public:170554",
+      "company": "Cresta",
+      "title": "Staff Software Engineer, Backend",
+      "location": "Canada",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170554-staff-software-engineer-backend-4",
+      "posted": "2026-12-23T02:48:30+00:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "Java",
+        "REST",
+        "Kubernetes",
+        "Docker",
+        "Elasticsearch",
+        "API",
+        "SQL",
+        "AWS"
+      ],
+      "score": 90,
+      "status": "pending",
+      "alerted": true,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "9fee614ba26473e9": {
+      "id": "jobicy:public:170519",
+      "company": "Kong Inc.",
+      "title": "Senior Software Engineer, Kong Identity",
+      "location": "Canada",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170519-senior-software-engineer-kong-identity",
+      "posted": "2026-12-23T02:44:15+00:00",
+      "salary": "CAD 175,000–200,000 / yearly",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "Kafka",
+        "Microservices",
+        "REST",
+        "Kubernetes",
+        "Redis",
+        "API",
+        "PostgreSQL",
+        "AWS",
+        "OpenTelemetry",
+        "Grafana"
+      ],
+      "score": 100,
+      "status": "pending",
+      "alerted": true,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "0b7641799dbe77a2": {
+      "id": "jobicy:public:170372",
+      "company": "Domino Data Lab",
+      "title": "Staff Software Engineer, Identity and Authorization",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170372-staff-software-engineer-identity-and-authorization-2",
+      "posted": "2026-12-22T07:04:04+00:00",
+      "salary": "USD 250,000–280,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "REST",
+        "Kubernetes",
+        "API",
+        "AWS"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "4168fb00b2bc797b": {
+      "id": "jobicy:public:170333",
+      "company": "Two Six Technologies",
+      "title": "Senior Software Engineer",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170333-senior-software-engineer-41",
+      "posted": "2026-12-22T04:25:17+00:00",
+      "salary": "USD 125,011–187,517 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Microservices",
+        "Kubernetes",
+        "Docker",
+        "Elasticsearch",
+        "AWS"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "31c0c02d555c4cae": {
+      "id": "jobicy:public:163706",
+      "company": "Temporal Technologies",
+      "title": "Senior Software Engineer, Cloud Data Storage",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/163706-senior-software-engineer-cloud-data-storage",
+      "posted": "2026-12-22T02:39:13+00:00",
+      "salary": "USD 176,000–231,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "AWS"
+      ],
+      "score": 60,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "007e67d83bacf987": {
+      "id": "jobicy:public:163651",
+      "company": "Teamworks",
+      "title": "Senior Software Engineer (AMS)",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/163651-senior-software-engineer-ams",
+      "posted": "2026-12-22T02:38:38+00:00",
+      "salary": "USD 185,000–185,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "API",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "a4582fcd467adc2f": {
+      "id": "jobicy:public:150994",
+      "company": "Canonical",
+      "title": "Software Engineer - Secure Container Images",
+      "location": "Anywhere",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
+      "posted": "2026-12-22T02:36:45+00:00",
+      "salary": "",
+      "regions": [
+        "Canada",
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "Docker",
+        "Jenkins",
+        "CI/CD"
+      ],
+      "score": 60,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "ddceb6f265f802b7": {
+      "id": "jobicy:public:151013",
+      "company": "Canonical",
+      "title": "Distributed Systems Testing Software Engineer, Python / Go",
+      "location": "Anywhere",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
+      "posted": "2026-12-22T02:36:07+00:00",
+      "salary": "",
+      "regions": [
+        "Canada",
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "Jenkins",
+        "AWS"
+      ],
+      "score": 55,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "d354e898eaeabce4": {
+      "id": "jobicy:public:170301",
+      "company": "Discord",
+      "title": "Staff Software Engineer, Safety Foundations",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170301-staff-software-engineer-safety-foundations",
+      "posted": "2026-12-21T10:49:57+00:00",
+      "salary": "USD 279,000–341,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kafka",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 65,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "14dee6c974bd08ec": {
+      "id": "jobicy:public:170286",
+      "company": "NetDocuments",
+      "title": "Staff Software Engineer - M365",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170286-staff-software-engineer-m365",
+      "posted": "2026-12-21T10:46:58+00:00",
+      "salary": "USD 170,000–190,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "Kafka",
+        "Microservices",
+        "REST",
+        "API",
+        "CI/CD",
+        "SQL",
+        "AWS"
+      ],
+      "score": 90,
+      "status": "pending",
+      "alerted": true,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "2009a0d5adbecf05": {
+      "id": "jobicy:public:170283",
+      "company": "Deepgram",
+      "title": "Senior/Staff Software Engineer, Frontier Research",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170283-senior-staff-software-engineer-frontier-research",
+      "posted": "2026-12-21T10:46:53+00:00",
+      "salary": "USD 216,000–270,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "Docker"
+      ],
+      "score": 60,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "c087e3f8d6f07fae": {
+      "id": "jobicy:public:155988",
+      "company": "hims & hers",
+      "title": "Staff Software Engineer (Full-stack/Backend)",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/155988-staff-software-engineer-full-stack-backend",
+      "posted": "2026-12-21T01:08:09+00:00",
+      "salary": "USD 190,000–230,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "CI/CD",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "0b51411a979b679b": {
+      "id": "jobicy:public:170085",
+      "company": "Pika",
+      "title": "Principal Software Engineer, Product",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170085-principal-software-engineer-product",
+      "posted": "2026-12-20T07:23:08+00:00",
+      "salary": "",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "Docker",
+        "Redis",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "85666bafb780c806": {
+      "id": "jobicy:public:163358",
+      "company": "Smartsheet",
+      "title": "Software Engineer II - Full Stack (Remote Eligible)",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/163358-software-engineer-ii-full-stack-remote-eligible",
+      "posted": "2026-12-20T02:49:32+00:00",
+      "salary": "USD 125,000–175,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "REST",
+        "Kubernetes",
+        "AWS"
+      ],
+      "score": 60,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "cc7f03e8c7ddb382": {
+      "id": "jobicy:public:163255",
+      "company": "MKS2 Technologies",
+      "title": "Senior Java Developer",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/163255-senior-java-developer",
+      "posted": "2026-12-20T02:48:27+00:00",
+      "salary": "USD 130,000–140,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "REST",
+        "Kubernetes",
+        "Docker",
+        "API",
+        "PostgreSQL",
+        "Hibernate",
+        "AWS"
+      ],
+      "score": 100,
+      "status": "pending",
+      "alerted": true,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "b60845ba6e9667d8": {
+      "id": "jobicy:public:163221",
+      "company": "DataGrail",
+      "title": "Staff Software Engineer",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/163221-staff-software-engineer-16",
+      "posted": "2026-12-20T02:47:16+00:00",
+      "salary": "USD 205,000–240,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "CI/CD",
+        "AWS"
+      ],
+      "score": 60,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "471c05f6d414d672": {
+      "id": "jobicy:public:153500",
+      "company": "Mural",
+      "title": "Senior Software Engineer, Integrated Workflows",
+      "location": "Argentina, Canada",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/153500-senior-software-engineer-integrated-workflows",
+      "posted": "2026-12-20T02:45:32+00:00",
+      "salary": "",
+      "regions": [
+        "Canada"
+      ],
+      "skills": [
+        "REST",
+        "API"
+      ],
+      "score": 60,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    },
+    "b28ce9e24734d288": {
+      "id": "jobicy:public:170036",
+      "company": "CentralReach",
+      "title": "Senior Software Engineer (Education)",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/170036-senior-software-engineer-education",
+      "posted": "2026-12-19T12:37:58+00:00",
+      "salary": "USD 140,000–160,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Kubernetes",
+        "Docker",
+        "API",
+        "CI/CD",
+        "SQL"
+      ],
+      "score": 75,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T03:32:53.413062+00:00",
+      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+    }
+  },
+  "last_jobicy_attempt": "2026-12-26T03:32:53.413062+00:00"
+}
