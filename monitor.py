@@ -197,15 +197,79 @@ def fetch_board(board):
     if not isinstance(raw, list): raise ValueError('Invalid job list')
     return [job for item in raw if isinstance(item,dict) and (job := make_job(provider,board,item)) is not None]
 
+TELEGRAM_MESSAGE_DELAY = 2
+TELEGRAM_MAX_RATE_RETRIES = 2
+TELEGRAM_MAX_RETRY_WAIT = 90
+
+
+class TelegramDeliveryError(RuntimeError):
+    """Contains only safe, controlled diagnostics, never request URLs or secrets."""
+
+
+def telegram_retry_delay(payload, headers=None):
+    # Honor Telegram's retry_after and Retry-After when provided. Do not
+    # shorten a long server-requested wait; defer to the next monitor run.
+    values = []
+    if isinstance(payload, dict) and isinstance(payload.get('parameters'), dict):
+        values.append(payload['parameters'].get('retry_after'))
+    if headers is not None:
+        values.append(headers.get('Retry-After'))
+    seconds = []
+    for value in values:
+        if type(value) is int and value >= 0:
+            seconds.append(value)
+        elif isinstance(value, str) and value.isascii() and value.isdigit() and len(value) <= 9:
+            seconds.append(int(value))
+    return max(seconds, default=30) + 1
+
+
 def telegram_send(message):
     token, chat = os.getenv('TELEGRAM_BOT_TOKEN'), os.getenv('TELEGRAM_CHAT_ID')
-    if not token or not chat: raise RuntimeError('Telegram secrets missing')
-    try:
-        request = urllib.request.Request('https://api.telegram.org/bot'+token+'/sendMessage', data=json.dumps({'chat_id':chat,'text':message,'disable_web_page_preview':True}).encode(), headers={'Content-Type':'application/json'}, method='POST')
-        with urllib.request.urlopen(request,timeout=25) as response:
-            if not json.load(response).get('ok'): raise RuntimeError('Telegram rejected message')
-    except (OSError,ValueError):
-        raise RuntimeError('Telegram delivery failed (check credentials or availability)') from None
+    if not token or not chat:
+        raise TelegramDeliveryError('Telegram secrets missing: configure TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID')
+    request = urllib.request.Request(
+        'https://api.telegram.org/bot' + token + '/sendMessage',
+        data=json.dumps({'chat_id':chat,'text':message,'disable_web_page_preview':True}).encode(),
+        headers={'Content-Type':'application/json'}, method='POST'
+    )
+    for attempt in range(TELEGRAM_MAX_RATE_RETRIES + 1):
+        headers = None
+        try:
+            with urllib.request.urlopen(request, timeout=25) as response:
+                payload = json.load(response)
+            if not isinstance(payload, dict):
+                raise TelegramDeliveryError('Telegram returned an invalid response')
+            if payload.get('ok') is True:
+                return
+            code = payload.get('error_code')
+            if type(code) is not int or not 100 <= code <= 599:
+                raise TelegramDeliveryError('Telegram API rejected the message')
+        except urllib.error.HTTPError as exc:
+            code = exc.code
+            headers = exc.headers
+            try:
+                payload = json.loads(exc.read(65536))
+            except (ValueError, OSError):
+                payload = {}
+            finally:
+                exc.close()
+        except (OSError, ValueError):
+            # A connection failure can leave delivery uncertain. Avoid
+            # resending immediately; the next scheduled run can retry.
+            raise TelegramDeliveryError('Telegram connection or response error; notification remains pending') from None
+
+        if code == 429:
+            delay = telegram_retry_delay(payload, headers)
+            if attempt >= TELEGRAM_MAX_RATE_RETRIES or delay > TELEGRAM_MAX_RETRY_WAIT:
+                raise TelegramDeliveryError('Telegram HTTP 429 rate limit; remaining notifications will retry on the next run') from None
+            print(f'Telegram HTTP 429 rate limit; waiting {delay}s before retry {attempt + 1}/{TELEGRAM_MAX_RATE_RETRIES}', flush=True)
+            time.sleep(delay)
+            continue
+
+        hints = {400:'check the chat ID or message format', 401:'check the bot token', 403:'check whether the bot can message this chat'}
+        hint = hints.get(code, 'check Telegram service availability')
+        raise TelegramDeliveryError(f'Telegram HTTP/API {code}: {hint}; notification remains pending') from None
+
 
 def alert_text(key, job):
     salary = job['salary'] or 'Not listed'
@@ -247,10 +311,16 @@ def scan(config,state,notify=False,save=True,now=None):
             time.sleep(0.3)
     if save: save_state(state)
     pending = sorted([(k,j) for k,j in state['jobs'].items() if j['status']=='pending' and not j['alerted'] and now - datetime.fromisoformat(j['last_seen']) <= timedelta(days=1)],key=lambda kv:-kv[1]['score'])
-    for key,job in pending[:config['max_alerts_per_run']]:
+    batch = pending[:config['max_alerts_per_run']]
+    if notify:
+        print(f'{len(pending)} pending notifications; sending up to {len(batch)} this run', flush=True)
+    for index,(key,job) in enumerate(batch):
         if notify:
+            if index:
+                time.sleep(TELEGRAM_MESSAGE_DELAY)
             telegram_send(alert_text(key,job)); job['alerted']=True
             if save: save_state(state)
+            print(f'Telegram notification {index + 1}/{len(batch)} confirmed (job {key})', flush=True)
         else: print(alert_text(key,job)+'\n')
     print(f'{successes} feeds succeeded; {len(failures)} failed; {len(pending)} pending notifications; {len(state["jobs"])} tracked jobs')
     return 1 if failures or not successes else 0
@@ -266,7 +336,14 @@ def main():
     args=parser.parse_args();config=read_json(CONFIG);state=load_state()
     if args.command=='scan':
         if args.dry_run and args.notify: parser.error('Dry-run cannot send Telegram messages')
-        code=scan(config,state,notify=args.notify,save=not args.dry_run);generate_report(state,config['profile']);return code
+        try:
+            return scan(config,state,notify=args.notify,save=not args.dry_run)
+        except TelegramDeliveryError as exc:
+            print(f'Monitor stopped: {exc}', file=sys.stderr, flush=True)
+            return 1
+        finally:
+            # Keep the report available even if Telegram delivery fails.
+            generate_report(state,config['profile'])
     if args.command in ('mark','open','prepare'):
         job=state['jobs'].get(args.job_id)
         if not job: parser.error('Unknown job ID')
