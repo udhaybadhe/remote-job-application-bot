@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+profile.private.json
+resume.pdf
+*.docx
+output/
+*.tmp
+.browser-profile/
+*.pdf
+*.doc
+profile.*.private.json

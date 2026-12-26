@@ -1,0 +1,2 @@
+# Optional local application assistant, separate from the scheduled monitor.
+playwright==1.62.0
