@@ -24,7 +24,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "4e26253049f3e7fa": {
       "id": "greenhouse:affirm:8197327003",
@@ -49,7 +50,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "701c67adf2d475ec": {
       "id": "greenhouse:affirm:8040388003",
@@ -74,7 +76,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "9d711b35b38983ce": {
       "id": "greenhouse:affirm:7785814003",
@@ -99,7 +102,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "4567c9b7aa438026": {
       "id": "greenhouse:affirm:7785812003",
@@ -124,7 +128,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "c377d7c5c39ea7b2": {
       "id": "greenhouse:affirm:8033589003",
@@ -149,7 +154,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "f4863a2154049670": {
       "id": "greenhouse:affirm:8230078003",
@@ -174,7 +180,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "dd554fd634c8c0c5": {
       "id": "greenhouse:affirm:8230080003",
@@ -199,7 +206,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "d96e2fb7ac1f6701": {
       "id": "greenhouse:affirm:8181191003",
@@ -225,7 +233,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "2338700070ad13c1": {
       "id": "greenhouse:affirm:8181193003",
@@ -249,9 +258,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "00a363e9b460dd72": {
       "id": "greenhouse:affirm:8199419003",
@@ -276,7 +286,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "1ba24fe188770210": {
       "id": "greenhouse:affirm:8199421003",
@@ -301,7 +312,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "18db00c779684c1f": {
       "id": "greenhouse:affirm:8201465003",
@@ -326,7 +338,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "a5e53d8852131031": {
       "id": "greenhouse:affirm:8201463003",
@@ -351,7 +364,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "f23cab2bfaba9ec1": {
       "id": "greenhouse:affirm:8009368003",
@@ -378,7 +392,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "2d464ee0ca2055b0": {
       "id": "greenhouse:affirm:8009366003",
@@ -405,7 +420,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "9d4e973c47488b00": {
       "id": "greenhouse:affirm:8040406003",
@@ -430,7 +446,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "8b201328cc0afc0d": {
       "id": "greenhouse:affirm:8040404003",
@@ -455,7 +472,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "a165671278b1c7fb": {
       "id": "greenhouse:affirm:8199161003",
@@ -480,7 +498,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "639f5650cc456284": {
       "id": "greenhouse:affirm:8199163003",
@@ -505,7 +524,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "80415855f34725bd": {
       "id": "greenhouse:affirm:8017286003",
@@ -530,7 +550,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "577f1221985e856d": {
       "id": "greenhouse:affirm:8017284003",
@@ -555,7 +576,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "2d674d6db0d54c7f": {
       "id": "greenhouse:affirm:7663434003",
@@ -579,9 +601,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "ab865f8f815b7ee4": {
       "id": "greenhouse:affirm:8208580003",
@@ -605,9 +628,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "bec7672265e8e297": {
       "id": "greenhouse:affirm:8057950003",
@@ -631,9 +655,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "d4a13e3b2738a185": {
       "id": "greenhouse:affirm:8057948003",
@@ -657,9 +682,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "eaeb9ffc18057d00": {
       "id": "greenhouse:affirm:8222697003",
@@ -684,7 +710,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "e8d3e7e604b5882a": {
       "id": "greenhouse:affirm:8222698003",
@@ -709,7 +736,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "d044ae0944d7b315": {
       "id": "greenhouse:affirm:8208526003",
@@ -734,7 +762,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "7f185814ee2a7dde": {
       "id": "greenhouse:affirm:8196112003",
@@ -759,7 +788,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "8f1533b332a87bbf": {
       "id": "greenhouse:affirm:8207671003",
@@ -784,7 +814,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "075a86bfa8ef55a3": {
       "id": "greenhouse:affirm:8016932003",
@@ -810,7 +841,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "c38c03f4b386ab5c": {
       "id": "greenhouse:affirm:7749753003",
@@ -834,7 +866,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "f28b9e1aeac12382": {
       "id": "greenhouse:affirm:8042399003",
@@ -859,7 +892,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "16d4e200f098b25f": {
       "id": "greenhouse:affirm:7813107003",
@@ -884,7 +918,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "1dbe6f8c5564d4a4": {
       "id": "greenhouse:affirm:8223487003",
@@ -908,9 +943,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "e58b17b70f0cde9b": {
       "id": "greenhouse:affirm:8003799003",
@@ -935,7 +971,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "15c77650029f5db6": {
       "id": "greenhouse:affirm:8003801003",
@@ -960,7 +997,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "7fdcb0da80bd734b": {
       "id": "greenhouse:affirm:7800317003",
@@ -985,7 +1023,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "49748a6c091fe663": {
       "id": "greenhouse:affirm:7800319003",
@@ -1010,7 +1049,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "b565ee20a20b0e21": {
       "id": "greenhouse:affirm:8040396003",
@@ -1037,7 +1077,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "59bfe63840c9d1fd": {
       "id": "greenhouse:affirm:8098803003",
@@ -1064,7 +1105,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "03f0da39798ef0bb": {
       "id": "greenhouse:affirm:7833950003",
@@ -1092,7 +1134,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "59ef1ab50adf723b": {
       "id": "greenhouse:affirm:7833952003",
@@ -1120,7 +1163,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "04318112869c8ef8": {
       "id": "greenhouse:affirm:7819704003",
@@ -1144,9 +1188,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "2fe6f8fe0c0b6cbd": {
       "id": "greenhouse:affirm:7719647003",
@@ -1170,9 +1215,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "468e0d5779fb4cfd": {
       "id": "greenhouse:affirm:7719649003",
@@ -1196,9 +1242,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "52ad8ee67f583c8d": {
       "id": "greenhouse:affirm:8208590003",
@@ -1223,7 +1270,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "63f131b67ebc0b56": {
       "id": "greenhouse:affirm:8162558003",
@@ -1248,7 +1296,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "24dc46a4eabb5b2f": {
       "id": "greenhouse:affirm:8162556003",
@@ -1273,7 +1322,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "e14514ccfed9330f": {
       "id": "greenhouse:affirm:8216745003",
@@ -1298,7 +1348,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "d98240f7988e67b7": {
       "id": "greenhouse:affirm:8216747003",
@@ -1323,7 +1374,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "c2d89b1600b93ec8": {
       "id": "greenhouse:affirm:7829427003",
@@ -1347,7 +1399,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "853666c872254e5e": {
       "id": "greenhouse:affirm:7829429003",
@@ -1371,7 +1424,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "95683745392bed88": {
       "id": "greenhouse:affirm:8040271003",
@@ -1396,7 +1450,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "c54c8c352c82aef3": {
       "id": "greenhouse:affirm:8040273003",
@@ -1421,7 +1476,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "7442df6170cd22df": {
       "id": "ashby:cohere:https://jobs.ashbyhq.com/cohere/41f23dad-9da2-451a-bd1e-a1800437cb64",
@@ -1447,7 +1503,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "499e183e02abdb5d": {
       "id": "ashby:cohere:https://jobs.ashbyhq.com/cohere/a10a96b5-f772-466d-9297-f021f78ca9c0",
@@ -1472,7 +1529,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "4e7bcde8e63b62fa": {
       "id": "ashby:cohere:https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
@@ -1497,7 +1555,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "ecba085e97006fed": {
       "id": "ashby:cohere:https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
@@ -1521,7 +1580,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "21dd223ae5b45869": {
       "id": "ashby:cohere:https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
@@ -1547,7 +1607,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "90a516b36854a6d3": {
       "id": "ashby:maximum:https://jobs.ashbyhq.com/maximum/5714dd51-732e-445c-bd0c-e7853f7094c2",
@@ -1573,7 +1634,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "f1791f7ff7692467": {
       "id": "ashby:maximum:https://jobs.ashbyhq.com/maximum/61167f22-0969-40fb-a6dc-cc8d7a482a8c",
@@ -1599,7 +1661,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "8d7de9a7e2a73622": {
       "id": "ashby:maximum:https://jobs.ashbyhq.com/maximum/dea7d745-bc93-4c9a-8f9a-30557f75b512",
@@ -1625,7 +1688,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "20444e9849a541f6": {
       "id": "lever:tryjeeves:5bd1a914-2832-4641-b50f-f3f40d69acfd",
@@ -1656,7 +1720,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "d7caaf8a4d8b7a64": {
       "id": "lever:tryjeeves:75cb18c2-fb97-4469-b000-2df1b7d73ce9",
@@ -1687,7 +1752,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "c3a149b5eebf58dc": {
       "id": "ashby:Archy:https://jobs.ashbyhq.com/Archy/6ccab302-5c12-47f5-bb69-277b500959d3",
@@ -1712,7 +1778,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "9fc0318032d4167c": {
       "id": "ashby:Archy:https://jobs.ashbyhq.com/Archy/e6091485-6c59-487c-be7a-20ea62770ed9",
@@ -1737,7 +1804,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:53:46.502835+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "e4c5f5ef3af6018b": {
       "id": "jobicy:public:171442",
@@ -1761,9 +1829,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "89eef07f846c4117": {
       "id": "jobicy:public:171318",
@@ -1791,7 +1860,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "bdd9581572dd4b13": {
       "id": "jobicy:public:171208",
@@ -1820,7 +1890,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "bac1bb628643fad3": {
       "id": "jobicy:public:171167",
@@ -1847,7 +1918,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "d784a0d43b2587b9": {
       "id": "jobicy:public:171093",
@@ -1874,7 +1946,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "4b9775e03f7978ce": {
       "id": "jobicy:public:171087",
@@ -1901,7 +1974,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "27f4cd6f5326bf54": {
       "id": "jobicy:public:171086",
@@ -1928,7 +2002,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "c104218cdc009bbe": {
       "id": "jobicy:public:171053",
@@ -1952,7 +2027,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "d52dd787b8790c17": {
       "id": "jobicy:public:170991",
@@ -1977,7 +2053,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "38b1360002a5dc02": {
       "id": "jobicy:public:170952",
@@ -2003,7 +2080,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "947b86dc637ba869": {
       "id": "jobicy:public:170652",
@@ -2030,7 +2108,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "dab3ff310639e736": {
       "id": "jobicy:public:170554",
@@ -2060,7 +2139,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "9fee614ba26473e9": {
       "id": "jobicy:public:170519",
@@ -2092,7 +2172,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "0b7641799dbe77a2": {
       "id": "jobicy:public:170372",
@@ -2119,7 +2200,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "4168fb00b2bc797b": {
       "id": "jobicy:public:170333",
@@ -2146,7 +2228,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "31c0c02d555c4cae": {
       "id": "jobicy:public:163706",
@@ -2170,7 +2253,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "007e67d83bacf987": {
       "id": "jobicy:public:163651",
@@ -2194,9 +2278,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "a4582fcd467adc2f": {
       "id": "jobicy:public:150994",
@@ -2223,7 +2308,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "ddceb6f265f802b7": {
       "id": "jobicy:public:151013",
@@ -2249,7 +2335,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "d354e898eaeabce4": {
       "id": "jobicy:public:170301",
@@ -2274,7 +2361,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "14dee6c974bd08ec": {
       "id": "jobicy:public:170286",
@@ -2304,7 +2392,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "2009a0d5adbecf05": {
       "id": "jobicy:public:170283",
@@ -2328,7 +2417,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "c087e3f8d6f07fae": {
       "id": "jobicy:public:155988",
@@ -2352,9 +2442,10 @@
       ],
       "score": 70,
       "status": "pending",
-      "alerted": false,
+      "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "0b51411a979b679b": {
       "id": "jobicy:public:170085",
@@ -2380,7 +2471,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "85666bafb780c806": {
       "id": "jobicy:public:163358",
@@ -2406,7 +2498,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "cc7f03e8c7ddb382": {
       "id": "jobicy:public:163255",
@@ -2438,7 +2531,8 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "b60845ba6e9667d8": {
       "id": "jobicy:public:163221",
@@ -2462,7 +2556,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "471c05f6d414d672": {
       "id": "jobicy:public:153500",
@@ -2486,7 +2581,8 @@
       "status": "pending",
       "alerted": false,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     },
     "b28ce9e24734d288": {
       "id": "jobicy:public:170036",
@@ -2513,8 +2609,37 @@
       "status": "pending",
       "alerted": true,
       "first_seen": "2026-12-26T03:32:53.413062+00:00",
-      "last_seen": "2026-12-26T03:32:53.413062+00:00"
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
+    },
+    "8969fef3a0a274bb": {
+      "id": "jobicy:public:171727",
+      "company": "Amplify",
+      "title": "Senior Full-Stack Software Engineer",
+      "location": "USA",
+      "work": "remote",
+      "type": "Full-Time",
+      "source": "jobicy",
+      "url": "https://jobicy.com/jobs/171727-senior-full-stack-software-engineer-4",
+      "posted": "2026-12-26T03:21:08+00:00",
+      "salary": "USD 147,000–152,000 / yearly",
+      "regions": [
+        "USA"
+      ],
+      "skills": [
+        "Java",
+        "Docker",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "score": 70,
+      "status": "pending",
+      "alerted": false,
+      "first_seen": "2026-12-26T10:21:22.212484+00:00",
+      "last_seen": "2026-12-26T10:21:22.212484+00:00",
+      "match_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
     }
   },
-  "last_jobicy_attempt": "2026-12-26T03:32:53.413062+00:00"
+  "last_jobicy_attempt": "2026-12-26T10:21:22.212484+00:00",
+  "active_profile_id": "72e12fb77bb7763b8f3171f16bbe00594fe2c9efb784f952568d29c14b9669f5"
 }
