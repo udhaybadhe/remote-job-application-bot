@@ -1,10 +1,13 @@
 import copy
+import io
+import os
+import urllib.error
 import json
 import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import patch, MagicMock
 import monitor as m
 
 CONFIG=m.read_json(m.CONFIG)
@@ -104,5 +107,96 @@ class StateTests(unittest.TestCase):
     def test_failure_no_reset(self,fetch,sleep):
         config=copy.deepcopy(CONFIG);config['boards']=config['boards'][:1];config['jobicy_enabled']=False;state={'version':1,'jobs':{},'last_jobicy_attempt':''}
         self.assertEqual(m.scan(config,state,save=False,now=NOW),1)
+
+class TelegramTests(unittest.TestCase):
+    def setUp(self):
+        env = patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN':'fixture-token', 'TELEGRAM_CHAT_ID':'fixture-chat'})
+        env.start()
+        self.addCleanup(env.stop)
+
+    @staticmethod
+    def response(payload):
+        context = MagicMock()
+        context.__enter__.return_value = io.BytesIO(json.dumps(payload).encode())
+        return context
+
+    @staticmethod
+    def http_error(code, payload=None, headers=None):
+        return urllib.error.HTTPError(
+            'https://api.telegram.org/botfixture-token/sendMessage',
+            code,'fixture error with secret-like content',headers or {},
+            io.BytesIO(json.dumps(payload or {}).encode())
+        )
+
+    @patch.object(m.time,'sleep')
+    @patch.object(m.urllib.request,'urlopen')
+    def test_rate_limit_retries_then_succeeds(self,open_url,sleep):
+        open_url.side_effect=[self.http_error(429,{'parameters':{'retry_after':3}}),self.response({'ok':True})]
+        m.telegram_send('test')
+        self.assertEqual(open_url.call_count,2)
+        sleep.assert_called_once_with(4)
+
+    @patch.object(m.time,'sleep')
+    @patch.object(m.urllib.request,'urlopen')
+    def test_rate_limit_long_wait_deferred(self,open_url,sleep):
+        open_url.side_effect=self.http_error(429,{'parameters':{'retry_after':120}})
+        with self.assertRaisesRegex(m.TelegramDeliveryError,'HTTP 429'):
+            m.telegram_send('test')
+        self.assertEqual(open_url.call_count,1)
+        sleep.assert_not_called()
+
+    @patch.object(m.time,'sleep')
+    @patch.object(m.urllib.request,'urlopen')
+    def test_rate_limit_bounded_retries(self,open_url,sleep):
+        open_url.side_effect=[self.http_error(429,headers={'Retry-After':'2'}) for _ in range(3)]
+        with self.assertRaisesRegex(m.TelegramDeliveryError,'HTTP 429'):
+            m.telegram_send('test')
+        self.assertEqual(open_url.call_count,3)
+        self.assertEqual(sleep.call_count,2)
+
+    @patch.object(m.urllib.request,'urlopen')
+    def test_unauthorized_no_token_in_error(self,open_url):
+        open_url.side_effect=self.http_error(401,{'description':'fixture-token'})
+        with self.assertRaisesRegex(m.TelegramDeliveryError,'HTTP/API 401') as cm:
+            m.telegram_send('test')
+        self.assertNotIn('fixture-token',str(cm.exception))
+        self.assertEqual(open_url.call_count,1)
+
+    @patch.object(m.urllib.request,'urlopen',side_effect=OSError('fixture-token'))
+    def test_connection_error_not_retried_immediately(self,open_url):
+        with self.assertRaisesRegex(m.TelegramDeliveryError,'connection or response error') as cm:
+            m.telegram_send('test')
+        self.assertNotIn('fixture-token',str(cm.exception))
+        self.assertEqual(open_url.call_count,1)
+
+    @patch.object(m.urllib.request,'urlopen')
+    def test_missing_secrets_safe_message(self,open_url):
+        with patch.dict(os.environ,{'TELEGRAM_BOT_TOKEN':'','TELEGRAM_CHAT_ID':''}):
+            with self.assertRaisesRegex(m.TelegramDeliveryError,'secrets missing'):
+                m.telegram_send('test')
+        open_url.assert_not_called()
+
+    @patch.object(m.time,'sleep')
+    @patch.object(m,'save_state')
+    @patch.object(m,'telegram_send')
+    @patch.object(m,'fetch_board',return_value=[job(),job(company='Other Example')])
+    def test_spacing_between_messages(self,fetch,send,save,sleep):
+        config=copy.deepcopy(CONFIG);config['boards']=config['boards'][:1];config['jobicy_enabled']=False
+        state={'version':1,'jobs':{},'last_jobicy_attempt':''}
+        self.assertEqual(m.scan(config,state,notify=True,now=NOW),0)
+        self.assertEqual(send.call_count,2)
+        sleep.assert_any_call(m.TELEGRAM_MESSAGE_DELAY)
+        self.assertTrue(all(j['alerted'] for j in state['jobs'].values()))
+
+    @patch.object(m.time,'sleep')
+    @patch.object(m,'save_state')
+    @patch.object(m,'telegram_send',side_effect=[None,m.TelegramDeliveryError('Telegram HTTP 429')])
+    @patch.object(m,'fetch_board',return_value=[job(),job(company='Other Example')])
+    def test_partial_delivery_preserves_sent_and_pending(self,fetch,send,save,sleep):
+        config=copy.deepcopy(CONFIG);config['boards']=config['boards'][:1];config['jobicy_enabled']=False
+        state={'version':1,'jobs':{},'last_jobicy_attempt':''}
+        with self.assertRaises(m.TelegramDeliveryError):
+            m.scan(config,state,notify=True,now=NOW)
+        self.assertEqual(sum(j['alerted'] for j in state['jobs'].values()),1)
 
 if __name__=='__main__':unittest.main()
